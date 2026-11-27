@@ -6,6 +6,7 @@
 <title>Eileen Phan's Portfolio</title>
 <meta name="description" content="Portfolio of college projects, internships, and more.">
 
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700&family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -704,89 +705,164 @@
       <h2>Projects</h2>
     </div>
 
-    <!-- PROJECT 1 -->
-    <div class="project">
+    <!-- PROJECT 6 -->
+    <div class="project" data-report="files/Phan_Air_Engine_Report.pdf" data-report-name="Phan_Air_Engine_Report.pdf">
       <figure class="project-figure">
         <div class="carousel">
-          <div class="carousel-track"> 
-            <div class="slide" data-caption="Fig. 8 — Flywheel assembly.">
-              <img src="images/Flywheel1.png" alt="Flywheel manufacturing">
+          <div class="carousel-track"> <!-- EDIT ME: swap in your own pictures -->
+            <div class="slide" data-caption="Fig. 1 — The finished air engine.">
+              <img src="images/AirEngine_Photo.jpg" alt="Finished compressed-air engine with cast three-spoke flywheel on a bent steel base">
             </div>
-            <div class="slide" data-caption="Fig. 2 — XX">
-              <img src="images/XX.png" alt="Flywheel manufacturing, second view">
-
+            <div class="slide" data-caption="Fig. 2 — Completed assembly in Siemens NX.">
+              <img src="images/AirEngine_CAD.jpg" alt="CAD model of the air engine assembly">
+            </div>
+            <div class="slide" data-caption="Fig. 3 — Exploded view at the start of the assembly sequence.">
+              <img src="images/AirEngine_Exploded.jpg" alt="Exploded CAD view of the air engine parts">
+            </div>
+            <div class="slide" data-caption="Fig. 4 — Flywheel assembly.">
+              <img src="images/Flywheel1.png" alt="Flywheel assembly">
             </div>
           </div>
         </div>
-        <figcaption>Fig. 8 — Flywheel assembly.</figcaption>
+        <figcaption>Fig. 1 — The finished air engine.</figcaption>
       </figure>
       <div class="project-body">
         <span class="eyebrow">Project 01 · ME 204 Mechanical Design, Individual Project</span>
-        <h3>Flywheel Manufacturing</h3>
+        <h3>Flywheel Air Engine</h3>
         <p>
-          A flywheel uses the conservation of angular momentum to store rotational energy by converting incoming power into rotational kinetic energy and keeping it stored as momentum.
-           I am building this to test a flywheel's energy storage capacity and to explore the effects of
-            different materials and manufacturing techniques on its performance. This project is unique in the sense 
-            that I am designing and manufacturing the flywheel from scratch, including the selection of materials, 
-            the design of the geometry, and the fabrication process. The goal is to create a flywheel that can store 
-            a significant amount of energy while maintaining structural integrity and safety.
+          I built a small engine that runs on compressed air. Each custom part was made with a different process.
+          The flywheel was cast and then turned on a lathe, the backbone was milled on a CNC, the base was plasma
+          cut from sheet steel, the feet were injection molded, and the propeller was a carbon fiber layup. I wrote
+          the toolpaths in Siemens NX. At 8 psi it ran at about 261 RPM and made 234 mW.
         </p>
         <div class="tags">
-          <span class="tag">Siemens Simulations</span>
-          <span class="tag">Rotational Imbalance</span>
+          <span class="tag">Siemens NX CAM</span>
+          <span class="tag">Casting</span>
+          <span class="tag">4-Axis CNC</span>
+          <span class="tag">Plasma Cutting</span>
+          <span class="tag">Motion Simulation</span>
         </div>
         <div class="project-links">
           <button type="button" class="read-more" aria-haspopup="dialog">Read More</button>
+          <a class="report-link" href="files/Phan_Air_Engine_Report.pdf" target="_blank" rel="noopener" download="Phan_Air_Engine_Report.pdf">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14"/></svg>
+            Download Final Report
+          </a>
         </div>
       </div>
 
       <template class="more">
-        
-        <p class="lead">Part of ME 204 Mechanical Design, I am designing, machining, and casting a flywheel air engine to practice the fundamentals on how manufacturing choices impact its operational parameters. (Ongoing Project)</p>
+        <!-- EDIT ME: the text and pictures shown in this project's pop-up -->
+        <p class="lead">For ME 204, I built an air engine and made each custom part with a different manufacturing process. Then I tested it and compared the results to a simulation.</p>
 
         <div class="more-gallery">
           <figure class="more-figure">
-            <img src="images/FlyWheel1A.png" alt="Flywheel manufacturing" loading="lazy">
-            <figcaption>Fig. 2 — Flywheel exploded assembly view.</figcaption>
+            <img src="images/AirEngine_Photo.jpg" alt="Finished compressed-air engine" loading="lazy">
+            <figcaption>Fig. 1 — The finished air engine.</figcaption>
           </figure>
           <figure class="more-figure">
-            <img src="images/FlyWheel2A.png" alt="Flywheel manufacturing, second view" loading="lazy">
-            <figcaption>Fig. 3 — Flywheel assembly showing the file and corresponding part name.</figcaption>
+            <img src="images/AirEngine_CAD.jpg" alt="CAD model of the air engine assembly" loading="lazy">
+            <figcaption>Fig. 2 — Completed assembly in Siemens NX.</figcaption>
           </figure>
         </div>
 
         <h3>Overview</h3>
-        <p>Every part of the flywheel -- the wheel, stand, feet, dog, propeller, crank, cylinder, and backbone -- was manufactured by me using several different processes, which let me compare how each one affected mass distribution, balance, and strength. The wheel was pewter cast to concentrate mass at the rim and maximize rotational inertia, the stand was CNC machined for tight tolerances on the bearing bore, and the feet were injection molded for repeatable, low-cost production. The final stored energy will be tested at a specific RPM in order to quantify how the design performed.</p>
+        <p>Using a different process for each part meant I had to design each one around how it would be made. I modeled the engine in Siemens NX, made drawings for the machined parts, and wrote the CAM programs for the mill, lathe, and plasma cutter.</p>
 
-                <div class="more-gallery">
+        <h3>Flywheel: casting, then turning</h3>
+        <p>I went with a three-spoke flywheel so most of the mass sits at the rim. I milled the mold from a 5.5 × 5.5 × 0.75 in block using a 0.25 in tapered tool, which gave the walls 10° of draft so the casting would come out. After casting, I turned the flywheel on the lathe to bring it to final size and make it concentric with the bore. That keeps it balanced when it spins.</p>
+
+        <div class="more-gallery">
           <figure class="more-figure">
-            <img src="images/FlyWheel2.png" alt="Flywheel manufacturing" loading="lazy">
-            <figcaption>Fig. 4 — CNC machining the stand.</figcaption>
+            <img src="images/FlywheelMold.jpg" alt="Finished milled flywheel mold" loading="lazy">
+            <figcaption>Fig. 5 — The finished flywheel mold.</figcaption>
           </figure>
           <figure class="more-figure">
-            <img src="images/FlyWheel3.png" alt="Flywheel manufacturing, second view" loading="lazy">
-            <figcaption>Fig. 5 — Injection molding the feet.</figcaption>
+            <img src="images/FlywheelMold_CAD.jpg" alt="CAD of the flywheel mold cavity" loading="lazy">
+            <figcaption>Fig. 6 — Mold CAD, with 10° draft on the walls for pattern release.</figcaption>
           </figure>
-                    <figure class="more-figure">
-            <img src="images/FlyWheel4.png" alt="Flywheel manufacturing, second view" loading="lazy">
-            <figcaption>Fig. 6 — Carbon fiber layup of the propeller.</figcaption>
+          <figure class="more-figure">
+            <img src="images/FlyWheel5.jpeg" alt="Pewter casting prototype of the wheel" loading="lazy">
+            <figcaption>Fig. 7 — Metal casting prototype of the wheel in pewter.</figcaption>
           </figure>
-                    <figure class="more-figure">
-            <img src="images/FlyWheel5.jpeg" alt="Flywheel manufacturing, second view" loading="lazy">
-            <figcaption>Fig. 7 — Metal casting prototype of a wheel using pewter.</figcaption>
+          <figure class="more-figure">
+            <img src="images/Flywheel_Lathe.jpg" alt="Lathe setup for finishing the flywheel" loading="lazy">
+            <figcaption>Fig. 8 — Lathe setup for finish-turning the flywheel.</figcaption>
           </figure>
         </div>
 
-        <h3>Approach</h3>
-        <p>I modeled the flywheel in SolidWorks and ran Siemens simulations to predict rotational imbalance before committing to manufacturing to ensure that there was no significant off-center mass distribution at speed that would translate into bearing wear and vibration. After machining and casting each component, I balanced the assembly and reduced measured imbalance by through iterative material removal at the rim. The biggest lesson from machining especially was how much manufacturing tolerance compounds across a multi-process build, and how important it is for an engineer to consider the cumulative effect of these tolerances by actually building the parts themselves. This is an ongoing project that is still being worked upon; final results will be available soon.</p>
+        <h3>Backbone, base, and the other parts</h3>
+        <p>The backbone has features on several sides. I used the mill's rotary A-axis to reach each side without re-clamping, so the features stayed lined up. The base is a flat profile in 0.060 in sheet steel, so I plasma cut it in one pass and then bent and bolted it. Tolerances weren't a big concern there. The feet were injection molded and the propeller was a carbon fiber layup.</p>
+
+        <div class="more-gallery">
+          <figure class="more-figure">
+            <img src="images/Base_Plasma.jpg" alt="Plasma cutting toolpath for the engine base" loading="lazy">
+            <figcaption>Fig. 9 — Plasma-cut toolpath for the sheet-steel base.</figcaption>
+          </figure>
+          <figure class="more-figure">
+            <img src="images/FlyWheel2.png" alt="CNC machining" loading="lazy">
+            <figcaption>Fig. 10 — CNC machining the stand.</figcaption>
+          </figure>
+          <figure class="more-figure">
+            <img src="images/FlyWheel3.png" alt="Injection molding the feet" loading="lazy">
+            <figcaption>Fig. 11 — Injection molding the feet.</figcaption>
+          </figure>
+          <figure class="more-figure">
+            <img src="images/FlyWheel4.png" alt="Carbon fiber layup of the propeller" loading="lazy">
+            <figcaption>Fig. 12 — Carbon fiber layup of the propeller.</figcaption>
+          </figure>
+          <figure class="more-figure wide">
+            <img src="images/AirEngine_Exploded.jpg" alt="Exploded view of the air engine" loading="lazy">
+            <figcaption>Fig. 3 — Exploded view at the start of the assembly sequence.</figcaption>
+          </figure>
+        </div>
+
+        <h3>Test results</h3>
+        <p>Averages over the last two cycles of the test:</p>
+        <ul>
+          <li>Supply pressure: 7.99 psi</li>
+          <li>Speed: 261 RPM</li>
+          <li>Torque: 8.55 N·mm (0.0756 lbf·in)</li>
+          <li>Power: 234 mW, or 29.2 mW per psi of supply pressure</li>
+          <li>Balance: class 1</li>
+        </ul>
+
+        <div class="more-gallery">
+          <figure class="more-figure wide">
+            <img src="images/AirEngine_TestData.png" alt="Reduced pressure and speed signals from the engine test" loading="lazy">
+            <figcaption>Fig. 13 — Reduced test signal over the final cycles.</figcaption>
+          </figure>
+        </div>
+
+        <h3>Simulation vs. reality</h3>
+        <p>I also ran a motion simulation of the engine in Siemens NX. The simulated speed matched the test. The speed fluctuation (C<sub>s</sub>) didn't: 6.7% in the simulation vs. 15.6% measured. The simulation assumes a perfect flywheel, steady pressure, and constant friction. The real engine is a little unbalanced, leaks air at the port, and has friction that changes with crank angle.</p>
+        <p>C<sub>s</sub> depends on the flywheel's inertia, the average speed, and how unevenly the cylinder pushes. A heavier flywheel runs smoother with less vibration. A lighter one runs faster but rougher.</p>
+
+        <div class="more-gallery">
+          <figure class="more-figure wide">
+            <img src="images/AirEngine_MotionSim.png" alt="Motion simulation of the air engine with torque and speed plots" loading="lazy">
+            <figcaption>Fig. 14 — Motion simulation with the flywheel, showing torque and speed over time.</figcaption>
+          </figure>
+        </div>
+
+        <h3>What I'd improve</h3>
+        <ul>
+          <li>Measure pressure closer to the cylinder, since air leaked at the port</li>
+          <li>Use a higher sampling rate, filtering, and a longer averaging time</li>
+          <li>Use the real flywheel's mass properties in the simulation and test at a few different pressures</li>
+        </ul>
+        <p>My biggest takeaway was how much tolerances stack up when parts come from different processes. Making them myself showed me that more than any drawing did.</p>
       </template>
     </div>
 
-
+    <!-- PROJECT 1 — duplicate this whole <div class="project"> block for each project.
+         PICTURES: each <div class="slide"> is one swipeable picture. Add or remove slides freely,
+                   and give each one its own data-caption.
+         POP-UP:   everything inside <template class="more"> is what appears when someone clicks Read More. -->
     <div class="project">
       <figure class="project-figure">
         <div class="carousel">
-          <div class="carousel-track"> 
+          <div class="carousel-track"> <!-- EDIT ME: swap in your own pictures -->
             <div class="slide" data-caption="Fig. 8 — Full setup.">
               <img src="images/WaterHammer1.jpg" alt="Water hammer test rig, full setup">
             </div>
@@ -820,7 +896,7 @@ applications (Domestic Hot Water).
       </div>
 
       <template class="more">
-     
+        <!-- EDIT ME: the text and pictures shown in this project's pop-up -->
         <p class="lead">Testing and characterization of pumps is essential for ensuring their reliability and performance in real-world applications.</p>
 
         <div class="more-gallery">
@@ -842,7 +918,7 @@ applications (Domestic Hot Water).
       </template>
     </div>
 
-    
+    <!-- PROJECT 4 -->
     <div class="project" data-report="files/Aeroacoustic_Turbine_Report.pdf" data-report-name="Phan_Aeroacoustic_Turbine_Report.pdf">
       <figure class="project-figure">
         <div class="carousel">
@@ -883,7 +959,7 @@ applications (Domestic Hot Water).
       </div>
 
       <template class="more">
-    
+        <!-- EDIT ME: the text and pictures shown in this project's pop-up -->
         <p class="lead">"Ever Better Blades" is a five-person team project (ME 241: Mechanics Lab) testing whether toroidal, closed-loop turbine blades, already used to quiet marine propellers, can hold their own against a conventional curved blade for residential wind power, on both efficiency and noise.</p>
 
         <div class="more-gallery">
@@ -917,11 +993,11 @@ applications (Domestic Hot Water).
       </template>
     </div>
 
-    <!-- PROJECT 4 -->
+    <!-- PROJECT 3 -->
     <div class="project">
       <figure class="project-figure">
         <div class="carousel">
-          <div class="carousel-track"> 
+          <div class="carousel-track"> <!-- EDIT ME: swap in your own pictures or videos -->
             <div class="slide" data-caption="Fig. 15 — CFD analysis of TES tank using Luminary AI. Parts are redacted per request.">
               <img src="images/CFD.gif" alt="Thermal energy storage model animation">
             </div>
@@ -953,7 +1029,7 @@ applications (Domestic Hot Water).
       </div>
 
       <template class="more">
-      
+        <!-- EDIT ME: the text and pictures shown in this project's pop-up -->
         <p class="lead">CFD analysis of the thermal performance of thermal energy storage (TES) tanks for data center cooling.</p>
 
         <div class="more-gallery">
@@ -980,11 +1056,11 @@ applications (Domestic Hot Water).
       </template>
     </div>
 
-    <!-- PROJECT 5 -->
+    <!-- PROJECT 2 -->
     <div class="project">
       <figure class="project-figure">
         <div class="carousel">
-          <div class="carousel-track"> 
+          <div class="carousel-track"> <!-- EDIT ME: swap in your own pictures -->
             <div class="slide" data-caption="Fig. 16 — Self-sensing test loop with parallel flow configuration.">
               <img src="images/Self_Sensing_Test_Loop_Parallel_Flow.png" alt="Self-sensing test loop in a parallel flow configuration">
             </div>
@@ -1018,7 +1094,7 @@ applications (Domestic Hot Water).
       </div>
 
       <template class="more">
-        
+        <!-- EDIT ME: the text and pictures shown in this project's pop-up -->
         <p class="lead">A closed-loop test rig for evaluating the self-sensing capabilities of a new type of sensor used at my internship.</p>
 
         <div class="more-gallery">
@@ -1164,7 +1240,7 @@ documentation for outdated VAV and CAV Revit part families</li>
         </ul>
       </div>
       <div class="skill-group">
-        <h4>Testing & Analysis</h4> 
+        <h4>Testing & Analysis</h4> <!-- EDIT ME: added from your project tags and internship bullets -->
         <ul>
           <li>FEA (Finite Element Analysis)</li>
           <li>CFD (Computational Fluid Dynamics)</li>
@@ -1207,11 +1283,11 @@ documentation for outdated VAV and CAV Revit part families</li>
       <h2>My experience as a...</h2>
     </div>
     <div class="exp-row">
-      <div class="exp-track"> 
+      <div class="exp-track"> <!-- EDIT ME: swap in your own pictures/text -->
 
         <div class="exp-card">
           <button type="button" class="exp-cover" aria-haspopup="dialog">
-            <img src="images/Viasat2.WEBP" alt="Viasat Finalist cover photo"> 
+            <img src="images/Viasat2.WEBP" alt="Viasat Finalist cover photo"> <!-- EDIT ME: swap image -->
           </button>
           <div class="exp-caption">
             <span class="eyebrow">Competition</span>
@@ -1235,7 +1311,7 @@ documentation for outdated VAV and CAV Revit part families</li>
 
         <div class="exp-card">
           <button type="button" class="exp-cover" aria-haspopup="dialog">
-            <img src="images/edge3.jpg" alt="EDGE Fellow cover photo"> 
+            <img src="images/edge3.jpg" alt="EDGE Fellow cover photo"> <!-- EDIT ME: swap image -->
           </button>
           <div class="exp-caption">
             <span class="eyebrow">Fellowship</span>
@@ -1259,7 +1335,7 @@ documentation for outdated VAV and CAV Revit part families</li>
 
         <div class="exp-card">
           <button type="button" class="exp-cover" aria-haspopup="dialog">
-            <img src="images/lspace2.jpg" alt="NASA L'Space Lead Engineer cover photo"> 
+            <img src="images/lspace2.jpg" alt="NASA L'Space Lead Engineer cover photo"> <!-- EDIT ME: swap image -->
           </button>
           <div class="exp-caption">
             <span class="eyebrow">NASA Program</span>
@@ -1280,7 +1356,7 @@ This experience has shaped how I approach engineering by teaching me to look bey
 
         <div class="exp-card">
           <button type="button" class="exp-cover" aria-haspopup="dialog">
-            <img src="images/sase1.jpeg" alt="SASE regional coordinator cover photo">
+            <img src="images/sase1.jpeg" alt="SASE regional coordinator cover photo"> <!-- EDIT ME: swap image -->
           </button>
           <div class="exp-caption">
             <span class="eyebrow">Leadership</span>
@@ -1421,7 +1497,9 @@ One principle that guides my approach to leadership is General Colin Powell’s 
     }
   }
   function pruneMissing(root) {
-
+    // Skip <img> tags with no src yet — e.g. the lightbox's own <img id="lb-img">,
+    // which is intentionally empty until a picture is clicked. Only an img that
+    // was actually pointed at a picture file can be "missing" one.
     const imgs = Array.from(root.querySelectorAll('img')).filter(function (img) {
       return !!img.getAttribute('src');
     });
