@@ -155,7 +155,7 @@ section { padding-top: clamp(56px, 9vw, 104px); }
   display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: clamp(20px, 3.5vw, 40px);
   padding: 28px 0; color: inherit; text-decoration: none; align-items: start;
 }
-.work-thumb { border: 1px solid var(--pewter); background: var(--sheet); overflow: hidden; aspect-ratio: 4 / 3; }
+.work-thumb { border: 1px solid var(--pewter); background: var(--sheet); overflow: hidden; aspect-ratio: 6 / 5; }
 .work-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
 .work-link:hover .work-thumb img { transform: scale(1.03); }
 .work-meta { font-size: var(--step--1); color: var(--steel); margin-bottom: 6px; }
@@ -286,3 +286,12 @@ details .more figure { margin: 0 0 14px; }
 .lightbox.open { display: flex; }
 .lightbox img { max-width: 100%; max-height: 100%; object-fit: contain; background: #fff; }
 .lightbox button { position: absolute; top: 14px; right: 16px; background: none; border: 1.5px solid #fff; color: #fff; font: 600 0.9rem var(--sans); padding: 6px 12px; cursor: pointer; }
+
+/* Short looping clips (vertical phone video) */
+.clip { margin: 28px 0 30px; display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 20px; align-items: end; }
+.clip video { width: 100%; border: 1px solid var(--pewter); background: #000; aspect-ratio: 9 / 16; object-fit: cover; }
+.clip figcaption { font-family: var(--sans); font-size: var(--step--1); color: var(--steel); }
+@media (max-width: 640px) { .clip { grid-template-columns: 1fr; } .clip video { max-width: 320px; } }
+.cs-cover.gallery { border: 0; background: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.cs-cover.gallery img { border: 1px solid var(--pewter); aspect-ratio: 15 / 14; object-fit: cover; max-height: none; }
+@media (max-width: 720px) { .cs-cover.gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
