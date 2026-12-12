@@ -3,8 +3,8 @@
 Plain HTML/CSS site with no build step. GitHub Pages serves it straight from the repo root.
 
 ```
-index.html          Home: title block, how I work, work list, experience, skills, beyond, contact
-work/*.html         One case study per project
+index.html          Home: intro, projects, what I have learned, experience, skills, activities, contact
+work/*.html         One page per project
 assets/css/site.css All styling
 assets/js/site.js   Click-to-enlarge images and the "On this page" highlight
 assets/fonts/       Self-hosted Archivo and Source Serif 4 (no Google Fonts call)
