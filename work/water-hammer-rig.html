@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Water hammer test rig | Eileen Phan</title>
-<meta name="description" content="During my internship I designed a test rig that creates water hammer by closing a valve quickly. It measures the pressure spike so the lab can check whether pumps and other parts for domestic hot water can handle it.">
+<meta name="description" content="During my internship I designed a test rig that creates water hammer by closing a valve quickly. It measures the pressure spike so the lab can check whether pumps and other parts for domestic hot water can handle it. I also built a second loop for testing self-sensing pumps.">
 <meta property="og:title" content="Water hammer test rig | Eileen Phan">
-<meta property="og:description" content="During my internship I designed a test rig that creates water hammer by closing a valve quickly. It measures the pressure spike so the lab can check whether pumps and other parts for domestic hot water can handle it.">
+<meta property="og:description" content="During my internship I designed a test rig that creates water hammer by closing a valve quickly. It measures the pressure spike so the lab can check whether pumps and other parts for domestic hot water can handle it. I also built a second loop for testing self-sensing pumps.">
 <meta name="theme-color" content="#FAFBFC">
 <link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/site.css">
@@ -22,14 +22,14 @@
 <div class="wrap cs-hero">
   <a class="crumb" href="../index.html#projects">Back to all projects</a>
   <h1>Water hammer test rig</h1>
-  <p class="lede">During my internship at Taco, I designed a test rig that creates water hammer in a controlled way, so the lab can check whether pumps and parts for domestic hot water can handle it.</p>
+  <p class="lede">During my internship at Taco, I designed a test rig that creates water hammer in a controlled way, so the lab can check whether pumps and parts for domestic hot water can handle it. I also built a second rig for testing self-sensing pumps, which is covered at the end of this page.</p>
   <p class="nda-note"><span>This project is covered by an NDA, so I describe how I approached the work without sharing confidential numbers, drawings, or product designs.</span></p>
-  <dl class="titleblock"><div class="tb-span2"><dt>Company</dt><dd>Taco Comfort Solutions</dd></div><div class="tb-span2"><dt>Role</dt><dd>Mechanical engineering intern, hydraulics</dd></div><div class="tb-span2 tb-end"><dt>When</dt><dd>May to Aug 2026</dd></div><div class="tb-span4 tb-last tb-wide-m"><dt>My work</dt><dd>Rig design, sensor selection, P&amp;ID, documentation</dd></div><div class="tb-span2 tb-end tb-last tb-wide-m"><dt>Status</dt><dd>Built and validated</dd></div></dl>
+  <dl class="titleblock"><div class="tb-span2"><dt>Company</dt><dd>Taco Comfort Solutions</dd></div><div class="tb-span2"><dt>Role</dt><dd>Mechanical engineering intern, hydraulics</dd></div><div class="tb-span2 tb-end"><dt>When</dt><dd>May to Aug 2026</dd></div><div class="tb-span4 tb-last tb-wide-m"><dt>My work</dt><dd>Rig design, sensor selection, P&amp;ID, documentation, self-sensing pump loop</dd></div><div class="tb-span2 tb-end tb-last tb-wide-m"><dt>Status</dt><dd>Both built; parallel-flow loop designed</dd></div></dl>
   
   <figure class="cs-cover"><img src="../img/water-hammer/rig-overview.webp" alt="Water hammer test rig" width="1600" height="738"></figure>
 </div>
 <div class="wrap cs-body">
-  <nav class="cs-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#background">Background</a></li><li><a href="#how-it-works">How the rig works</a></li><li><a href="#decisions">Design choices</a></li><li><a href="#role">My role</a></li></ol></nav>
+  <nav class="cs-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#background">Background</a></li><li><a href="#how-it-works">How the rig works</a></li><li><a href="#decisions">Design choices</a></li><li><a href="#role">My role</a></li><li><a href="#self-sensing">Second rig: self-sensing pump test loop</a></li></ol></nav>
   <article class="prose">
     <h2 id="background">Background</h2>
 <p>Water hammer happens when water flowing in a pipe is stopped suddenly, like when a valve closes fast. The water's momentum creates a pressure spike that travels back through the pipe. Over time, these spikes can crack housings and wear out seals.</p>
@@ -47,6 +47,15 @@
 <p>I designed the rig and worked with the technicians to size the pump, valve, and sensors. I also laid out the piping and instrumentation schematic the lab uses to build and run it.</p>
 <p>By the end of my internship, the rig was fully built and the schematic was validated. I wasn't able to run the pump qualification tests myself before I left, so I documented the rig in enough detail for someone else to run it without me. That's the part of this project I'm proudest of.</p>
 <figure class="fig"><img src="../img/water-hammer/rig-overview.webp" alt="The finished rig." width="1600" height="738" loading="lazy" decoding="async"><figcaption>The finished rig.</figcaption></figure>
+<h2 id="self-sensing">Second rig: self-sensing pump test loop</h2>
+<p>I also worked on a second test rig at Taco. A self-sensing pump estimates its own flow rate and pressure from motor data instead of using separate meters. This closed loop gives a measured reference, so we can check how accurate the pump's readings are.</p>
+<h3>Design</h3>
+<p>The loop started as a SolidWorks model. It's built from schedule 80 PVC pipe, nipples, valves, and vents, with a flow meter in line. I added custom flanges so different in-line pumps can be swapped in and out, and checked those flanges with FEA for ASME compliance.</p>
+<figure class="fig wide"><div class="fig-row contain" style="--n:2;--ar:4 / 3;"><img src="../img/self-sensing/single-flow-built.webp" alt="Built single-flow PVC test loop" width="1400" height="1050" loading="lazy" decoding="async"><img src="../img/self-sensing/parallel-flow-cad.webp" alt="CAD of the parallel-flow test loop with four pumps" width="1553" height="882" loading="lazy" decoding="async"></div><figcaption>The single-flow loop I built, and the parallel-flow loop I designed next.</figcaption></figure>
+<p>Since technicians would be using the loop every day, I thought about how they would interact with it and worked closely with the industrial engineering team on usability and safety.</p>
+<h3>What it measures</h3>
+<p>The loop measures flow rate and pressure, and we compare those numbers with what the pump reports. Taco was also adding new PLCs to the rig to automate data collection.</p>
+<p>I built the single-flow version and designed the parallel-flow version, but my internship ended before the parallel-flow loop was built. I also worked with the technicians on running and maintaining the loop, which included training on WEG variable frequency drives (VFDs).</p>
 
     <nav class="next-proj" aria-label="More projects">
       <a href="air-engine.html"><span>Previous</span>Flywheel air engine</a>
