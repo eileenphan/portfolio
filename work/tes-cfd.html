@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thermal storage tank CFD | Eileen Phan</title>
+<meta name="description" content="I ran CFD models of thermal energy storage tanks used for data center cooling. Using a cloud solver, I could run many flow rates and conditions at once, and we checked the results against standard STAR-CCM+ runs before sharing them with customers.">
+<meta property="og:title" content="Thermal storage tank CFD | Eileen Phan">
+<meta property="og:description" content="I ran CFD models of thermal energy storage tanks used for data center cooling. Using a cloud solver, I could run many flow rates and conditions at once, and we checked the results against standard STAR-CCM+ runs before sharing them with customers.">
+<meta name="theme-color" content="#FAFBFC">
+<link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../index.html">Eileen Phan</a>
+<nav class="site-nav" aria-label="Main"><a href="../index.html#projects" class="keep">Projects</a><a href="../index.html#experience" class="opt">Experience</a><a href="../index.html#skills" class="opt">Skills</a><a href="../index.html#activities" class="opt">Activities</a><a href="../index.html#contact" class="keep">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<div class="wrap cs-hero">
+  <a class="crumb" href="../index.html#projects">Back to all projects</a>
+  <h1>Thermal storage tank CFD</h1>
+  <p class="lede">During my internship at Taco, I ran CFD models of thermal energy storage tanks for data center cooling and checked the results before they went to customers.</p>
+  <p class="nda-note"><span>This project is covered by an NDA, so I describe how I approached the work without sharing confidential numbers, drawings, or product designs.</span></p>
+  <dl class="titleblock"><div class="tb-span2"><dt>Company</dt><dd>Taco Comfort Solutions</dd></div><div class="tb-span2"><dt>Role</dt><dd>Mechanical engineering intern</dd></div><div class="tb-span2 tb-end"><dt>When</dt><dd>May to Aug 2026</dd></div><div class="tb-span4 tb-last tb-wide-m"><dt>Tools</dt><dd>STAR-CCM+, Luminary cloud CFD, parametric SolidWorks</dd></div><div class="tb-span2 tb-end tb-last tb-wide-m"><dt>Delivered</dt><dd>Thermal performance results for customers</dd></div></dl>
+  
+  <figure class="cs-cover dark"><video src="../media/tes-cfd.mp4" poster="../img/tes/cfd-poster.webp" autoplay muted loop playsinline preload="metadata" width="1280" height="720" aria-label="Animation of temperature layers inside a thermal storage tank during discharge"></video></figure><p class="small muted" style="margin-top:8px">CFD of a storage tank discharging. Warm water (red) is drawn down as cold water (blue) fills from the bottom. Some parts are blacked out.</p>
+</div>
+<div class="wrap cs-body">
+  <nav class="cs-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#background">Background</a></li><li><a href="#what-i-did">What I did</a></li><li><a href="#ai">Using AI tools in simulation</a></li></ol></nav>
+  <article class="prose">
+    <h2 id="background">Background</h2>
+<p>Thermal energy storage (TES) tanks store chilled water so data centers can use it for cooling when they need it most. Customers want to know how a tank will perform in their system, including how long the cold water lasts and how well the tank stays stratified, with cold water at the bottom and warm water at the top.</p>
+<p>To answer that, the simulation needed to be accurate and fast enough to run across many flow rates and conditions.</p>
+<h2 id="what-i-did">What I did</h2>
+<p>I ran transient CFD models of TES tanks in STAR-CCM+ and Luminary, and set up a cloud-based parameter sweep across a range of flow rates and ambient conditions. Each model tracked how the tank's temperature layers changed over a full charge and discharge cycle, so we could compare the results to the customer's cooling needs.</p>
+<p>I was also in charge of a parameterized SolidWorks model of the tank. I updated how the main dimensions were linked so the model would scale correctly, then checked it against existing tank sizes until all of them were within tolerance.</p>
+<h2 id="ai">Using AI tools in simulation</h2>
+<p>Running each STAR-CCM+ case one at a time would have taken too long to cover more than a few conditions during my internship. Luminary's cloud solver let me run dozens of cases in parallel, which made the full sweep possible.</p>
+<p>I still had to set up the physics, boundary conditions, and mesh myself, and I made sure to check the results. My manager and I compared a set of the Luminary cases against matching STAR-CCM+ runs to confirm the thermal trends, and we only shared numbers with customers after they passed that check.</p>
+<p>This was my first time using AI tools as part of an engineering workflow, and I found them really helpful for covering more cases in less time.</p>
+
+    <nav class="next-proj" aria-label="More projects">
+      <a href="toroidal-turbine.html"><span>Previous</span>Toroidal wind turbine blades</a>
+      <a href="self-sensing-loop.html" style="text-align:right"><span>Next</span>Self-sensing pump test loop</a>
+    </nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<span>&copy; 2026 Eileen Phan</span>
+<span><a href="mailto:ephan@u.rochester.edu">ephan@u.rochester.edu</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/eileenphan">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

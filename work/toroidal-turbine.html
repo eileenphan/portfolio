@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toroidal wind turbine blades | Eileen Phan</title>
+<meta name="description" content="My team compared toroidal wind turbine blades with regular curved blades for home use. We expected the toroidal blades to make less power, but they made more at every wind speed we tested.">
+<meta property="og:title" content="Toroidal wind turbine blades | Eileen Phan">
+<meta property="og:description" content="My team compared toroidal wind turbine blades with regular curved blades for home use. We expected the toroidal blades to make less power, but they made more at every wind speed we tested.">
+<meta name="theme-color" content="#FAFBFC">
+<link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../index.html">Eileen Phan</a>
+<nav class="site-nav" aria-label="Main"><a href="../index.html#projects" class="keep">Projects</a><a href="../index.html#experience" class="opt">Experience</a><a href="../index.html#skills" class="opt">Skills</a><a href="../index.html#activities" class="opt">Activities</a><a href="../index.html#contact" class="keep">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<div class="wrap cs-hero">
+  <a class="crumb" href="../index.html#projects">Back to all projects</a>
+  <h1>Toroidal wind turbine blades</h1>
+  <p class="lede">For ME 241, my team tested whether toroidal blades, which are used on quiet boat propellers, could work as well as regular curved blades on a home wind turbine.</p>
+  
+  <dl class="titleblock"><div class="tb-span2"><dt>Course</dt><dd>ME 241 Mechanics Lab</dd></div><div class="tb-span2"><dt>Team</dt><dd>Five students; I worked on the toroidal blade CAD</dd></div><div class="tb-span2 tb-end"><dt>When</dt><dd>Spring 2026</dd></div><div class="tb-span4 tb-last tb-wide-m"><dt>Tools</dt><dd>Siemens NX, Onshape, QBlade, Bambu Lab H2D, Arduino</dd></div><div class="tb-span2 tb-end tb-last tb-wide-m"><dt>Result</dt><dd>Toroidal blades made more power</dd></div></dl>
+  <div class="downloads"><a class="btn" href="../files/Toroidal_Turbine_Report.pdf" download>Download final report (PDF, 3.5 MB)</a></div>
+  <figure class="cs-cover"><img style="max-height:560px" src="../img/turbine/toroidal-on-tower.webp" alt="Toroidal turbine on its test tower" width="1200" height="1372"></figure>
+</div>
+<div class="wrap cs-body">
+  <nav class="cs-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#question">The question</a></li><li><a href="#setup">Setting up the comparison</a></li><li><a href="#results">Results</a></li><li><a href="#limits">Limitations</a></li></ol></nav>
+  <article class="prose">
+    <h2 id="question">The question</h2>
+<p>Most home wind turbines use curved blades, and noise is a common complaint about them. Toroidal blades, which are shaped like closed loops, are already used on boat propellers because they're quieter. Our team of five wanted to see whether toroidal blades would also work well on a wind turbine.</p>
+<p>Based on what we read about marine propellers, we expected the toroidal blades to be about 15% less power-efficient but quieter.</p>
+<h2 id="setup">Setting up the comparison</h2>
+<p>We wanted the only difference between the two rotors to be the blade shape, so both used the same NACA 0018 airfoil and the same 356.5 mm diameter. I worked on the toroidal blade's CAD in Siemens NX and Onshape. The curved blade was made in QBlade using Schmitz optimization. We printed both in PLA on a Bambu Lab H2D printer.</p>
+<figure class="fig wide"><div class="fig-row contain" style="--n:2;--ar:1 / 1;"><img src="../img/turbine/toroidal-blade.webp" alt="Toroidal three-loop turbine blade" width="1100" height="1057" loading="lazy" decoding="async"><img src="../img/turbine/curved-blade.webp" alt="Conventional curved three-blade rotor" width="1100" height="967" loading="lazy" decoding="async"></div><figcaption>The toroidal rotor and the curved rotor, with the same airfoil and diameter.</figcaption></figure>
+<p>The toroidal blade took almost 12 hours to print. It was also heavier (3.75 oz compared to 2.25 oz) and had about 12 times the moment of inertia, just because of its shape.</p>
+<figure class="fig wide"><div class="fig-row" style="--n:2;--ar:3 / 4;"><img src="../img/turbine/print-supports.webp" alt="Toroidal blade print with support material still attached" width="900" height="1200" loading="lazy" decoding="async"><img src="../img/turbine/print-failure.webp" alt="Fractured blade print fragments" width="900" height="1028" loading="lazy" decoding="async"></div><figcaption>A print with its supports still attached, and an early print that broke because the leading edge was too thin.</figcaption></figure>
+<h3>How we tested</h3>
+<p>We tested indoors using a leaf blower with a cardboard nozzle to keep the airflow even, at four wind speeds between 4.25 and 9.68 m/s. A Hall-effect sensor and an Arduino measured the rotor speed. We used a microphone and subtracted the background noise to separate the blade noise from the motor noise.</p>
+<h2 id="results">Results</h2>
+<p>Our results didn't match our hypothesis. The toroidal blades were more power-efficient at every wind speed we tested, and they had a higher tip-speed ratio, meaning they spun faster compared to the wind.</p>
+<p>The toroidal blades were 5.5 to 8.7 dB louder at the same wind speed. However, they also spun about 50% faster, which explains most of the difference. When we compared noise per unit of power output, the toroidal blades did about as well as the curved blades, and were about 10% quieter at our highest wind speed. Our uncertainty ranges overlapped, so we reported this as a trend.</p>
+<figure class="fig"><img src="../img/turbine/poster.webp" alt="Our research poster." width="1800" height="1350" loading="lazy" decoding="async"><figcaption>Our research poster.</figcaption></figure>
+<h2 id="limits">Limitations</h2>
+<p>Our comparison had a few limitations. The two blades had different surface areas, our wooden test tower wasn't fully damped against vibration, and our microphone wasn't calibrated, so our sound levels are relative.</p>
+<p>For a follow-up test, we recommended a calibrated microphone, a curved blade with the same surface area, and a cost comparison. The full method and uncertainty analysis are in our report.</p>
+
+    <nav class="next-proj" aria-label="More projects">
+      <a href="water-hammer-rig.html"><span>Previous</span>Water hammer test rig</a>
+      <a href="tes-cfd.html" style="text-align:right"><span>Next</span>Thermal storage tank CFD</a>
+    </nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<span>&copy; 2026 Eileen Phan</span>
+<span><a href="mailto:ephan@u.rochester.edu">ephan@u.rochester.edu</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/eileenphan">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

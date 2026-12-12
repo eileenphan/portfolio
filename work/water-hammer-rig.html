@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water hammer test rig | Eileen Phan</title>
+<meta name="description" content="During my internship I designed a test rig that creates water hammer by closing a valve quickly. It measures the pressure spike so the lab can check whether pumps and other parts for domestic hot water can handle it.">
+<meta property="og:title" content="Water hammer test rig | Eileen Phan">
+<meta property="og:description" content="During my internship I designed a test rig that creates water hammer by closing a valve quickly. It measures the pressure spike so the lab can check whether pumps and other parts for domestic hot water can handle it.">
+<meta name="theme-color" content="#FAFBFC">
+<link rel="preload" href="../assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap">
+<a class="brand" href="../index.html">Eileen Phan</a>
+<nav class="site-nav" aria-label="Main"><a href="../index.html#projects" class="keep">Projects</a><a href="../index.html#experience" class="opt">Experience</a><a href="../index.html#skills" class="opt">Skills</a><a href="../index.html#activities" class="opt">Activities</a><a href="../index.html#contact" class="keep">Contact</a></nav>
+</div></header>
+<main id="main">
+
+<div class="wrap cs-hero">
+  <a class="crumb" href="../index.html#projects">Back to all projects</a>
+  <h1>Water hammer test rig</h1>
+  <p class="lede">During my internship at Taco, I designed a test rig that creates water hammer in a controlled way, so the lab can check whether pumps and parts for domestic hot water can handle it.</p>
+  <p class="nda-note"><span>This project is covered by an NDA, so I describe how I approached the work without sharing confidential numbers, drawings, or product designs.</span></p>
+  <dl class="titleblock"><div class="tb-span2"><dt>Company</dt><dd>Taco Comfort Solutions</dd></div><div class="tb-span2"><dt>Role</dt><dd>Mechanical engineering intern, hydraulics</dd></div><div class="tb-span2 tb-end"><dt>When</dt><dd>May to Aug 2026</dd></div><div class="tb-span4 tb-last tb-wide-m"><dt>My work</dt><dd>Rig design, sensor selection, P&amp;ID, documentation</dd></div><div class="tb-span2 tb-end tb-last tb-wide-m"><dt>Status</dt><dd>Built and validated</dd></div></dl>
+  
+  <figure class="cs-cover"><img src="../img/water-hammer/rig-overview.webp" alt="Water hammer test rig" width="1600" height="738"></figure>
+</div>
+<div class="wrap cs-body">
+  <nav class="cs-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#background">Background</a></li><li><a href="#how-it-works">How the rig works</a></li><li><a href="#decisions">Design choices</a></li><li><a href="#role">My role</a></li></ol></nav>
+  <article class="prose">
+    <h2 id="background">Background</h2>
+<p>Water hammer happens when water flowing in a pipe is stopped suddenly, like when a valve closes fast. The water's momentum creates a pressure spike that travels back through the pipe. Over time, these spikes can crack housings and wear out seals.</p>
+<p>Taco needed a way to create these pressure spikes in a controlled lab setting so they could check whether pumps and assemblies meant for domestic hot water (DHW) could handle them.</p>
+<h2 id="how-it-works">How the rig works</h2>
+<p>A Calpeda multistage pump pressurizes the loop. The test sample sits about 8 m downstream through 16 mm tubing, so the pressure wave has room to build up before it reaches the gauges. When the ball valve closes quickly, the flow stops and a pressure spike travels back to the sample. A Keller pressure sensor (rated to 50 bar, sampling at 5 kHz) and a PT100 temperature probe record it.</p>
+<p>A Caleffi water hammer arrestor and an air valve keep the surge in the test section, so it doesn't spread to the rest of the lab's plumbing. A 100 L tank with a 1.5 kW heater lets the rig run hot-water tests that match DHW conditions.</p>
+<figure class="fig wide"><div class="fig-row" style="--n:2;--ar:16 / 9;"><img src="../img/water-hammer/rig-valve-sensor.webp" alt="Quick-closing valve and pressure sensor assembly" width="1600" height="738" loading="lazy" decoding="async"><img src="../img/water-hammer/rig-pump.webp" alt="Multistage pump feeding the coiled tubing run" width="1600" height="738" loading="lazy" decoding="async"></div><figcaption>The valve and sensor assembly, and the pump feeding the coiled tubing.</figcaption></figure>
+<h2 id="decisions">Design choices</h2>
+<div class="decision"><h4>Placing the sample 8 m downstream</h4><dl><dt>What I needed</dt><dd>A long enough run of tubing for the pressure wave to build up the same way every time.</dd><dt>What I did</dt><dd>Ran about 8 m of 16 mm tubing between the pump and the sample, coiled up to fit on the rig.</dd></dl></div>
+<div class="decision"><h4>Protecting the lab plumbing</h4><dl><dt>What I needed</dt><dd>A way to keep the pressure spike from reaching the rest of the lab.</dd><dt>What I did</dt><dd>Added a water hammer arrestor and an air valve so the surge stays in the test section.</dd></dl></div>
+<div class="decision"><h4>Picking the pressure sensor</h4><dl><dt>What I needed</dt><dd>A water hammer spike only lasts a few milliseconds, so a slow sensor could miss the peak.</dd><dt>What I did</dt><dd>Used a pressure sensor that samples at 5 kHz, along with a temperature probe.</dd></dl></div>
+<div class="decision"><h4>Testing with hot water</h4><dl><dt>What I needed</dt><dd>Test conditions close to what the pumps see in real DHW systems.</dd><dt>What I did</dt><dd>Added a 100 L tank with a 1.5 kW heater so tests can run at hot water temperatures.</dd></dl></div>
+<h2 id="role">My role</h2>
+<p>I designed the rig and worked with the technicians to size the pump, valve, and sensors. I also laid out the piping and instrumentation schematic the lab uses to build and run it.</p>
+<p>By the end of my internship, the rig was fully built and the schematic was validated. I wasn't able to run the pump qualification tests myself before I left, so I documented the rig in enough detail for someone else to run it without me. That's the part of this project I'm proudest of.</p>
+<figure class="fig"><img src="../img/water-hammer/rig-overview.webp" alt="The finished rig." width="1600" height="738" loading="lazy" decoding="async"><figcaption>The finished rig.</figcaption></figure>
+
+    <nav class="next-proj" aria-label="More projects">
+      <a href="air-engine.html"><span>Previous</span>Flywheel air engine</a>
+      <a href="toroidal-turbine.html" style="text-align:right"><span>Next</span>Toroidal wind turbine blades</a>
+    </nav>
+  </article>
+</div>
+</main>
+<footer class="site-footer"><div class="wrap">
+<span>&copy; 2026 Eileen Phan</span>
+<span><a href="mailto:ephan@u.rochester.edu">ephan@u.rochester.edu</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/eileenphan">LinkedIn</a></span>
+</div></footer>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
